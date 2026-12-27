@@ -1,2 +1,2 @@
-export default function Field({label,children}){return <label className="field"><span>{label}</span>{children}</label>}
+export default function Field({label,...p}){return <div><label>{label}</label><input {...p}/></div>}
 
