@@ -1,0 +1,1 @@
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#075985;color:#fff;padding:13px 20px;border-radius:999px;font-weight:800;box-shadow:0 16px 38px rgba(7,89,133,.35);z-index:999;max-width:calc(100vw - 32px);text-align:center}@media(max-width:640px){.toast{bottom:16px;font-size:14px}}
