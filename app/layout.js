@@ -5,17 +5,17 @@ function Footer() {
   return (
     <footer className="yf-footer">
       <style>{`
-        .yf-footer{background:#323232;color:#d9d9d9;padding:60px 8vw 24px}
+        .yf-footer{color:#334155;padding:60px 8vw 24px}
         .yf-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;max-width:1200px;margin:0 auto}
         .yf-brand{font-size:36px;font-weight:800;color:#ff4c24;margin:0 0 18px}
         .yf-footer p{line-height:1.7;margin:0 0 10px}
-        .yf-footer h3{color:#fff;font-size:20px;letter-spacing:1px;margin:6px 0 20px}
+        .yf-footer h3{color:#111;font-size:20px;letter-spacing:1px;margin:6px 0 20px}
         .yf-links{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-        .yf-footer a{color:#d9d9d9;text-decoration:none}
+        .yf-footer a{color:#334155;text-decoration:none}
         .yf-footer a:hover{color:#ff4c24}
         .yf-social{display:flex;gap:14px;margin-top:24px}
-        .yf-social a{width:40px;height:40px;border:1px solid #d9d9d9;border-radius:50%;display:grid;place-items:center;font-weight:700}
-        .yf-bottom{max-width:1200px;margin:44px auto 0;padding-top:22px;border-top:1px solid #555;text-align:center}
+        .yf-social a{width:40px;height:40px;border:1px solid #334155;border-radius:50%;display:grid;place-items:center;font-weight:700}
+        .yf-bottom{max-width:1200px;margin:44px auto 0;padding-top:22px;border-top:1px solid #dbe3ef;text-align:center}
         @media(max-width:760px){.yf-grid{grid-template-columns:1fr}}
       `}</style>
       <div className="yf-grid">
