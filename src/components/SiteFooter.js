@@ -26,7 +26,7 @@ export default function SiteFooter() {
           </div>
         </div>
         <div>
-          <h3>COMPANY</h3>
+          <h3>Quick Links</h3>
           <ul className="yf-links">
             <li><a href="/">Home</a></li>
             <li><a href="/admin">Admin</a></li>
